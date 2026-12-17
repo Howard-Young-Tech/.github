@@ -1,2 +1,2 @@
-# .github
+# Howard Young Tech
 Public Profile
