@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-[Latest news] (https://howard-young-tech.github.io)
+[Latest news](https://howard-young-tech.github.io)
 
 **Here are some ideas to get you started:**
 
